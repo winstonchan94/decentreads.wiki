@@ -42,5 +42,5 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `book_id`            | integer   | not null, foreign ke           |
+| `book_id`            | integer   | not null, foreign key          |
 | `shelf_id`           | integer   | not null, foreign key          |
