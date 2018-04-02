@@ -8,7 +8,7 @@
    * Logged in users can add new books to the database
    * Logged in authors can edit the details of their books 
    * Users may browse a list of books
-   * Users can search books by title 
+   * Users can search books by title (tentative)
 4. **Bookshelves (04/08/2018, 2 days)** 
    * Logged in users can create new shelves
    * Logged in users can add books to their shelves
