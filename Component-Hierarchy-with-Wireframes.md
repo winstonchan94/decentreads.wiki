@@ -40,5 +40,10 @@
     * BookDetail (Should include all reviews)(best way?)
       * state: book: { ...details, reviews: { 1: {}...} 
 
-## BookSearch 
-* Components
+## BookSearch (lower prio for now)
+*BookSearchIndexContainer
+  *BookSearchIndex
+  *Route: /#/
+  *State: ui
+  *Components:
+    *BookSearchIndexItem
