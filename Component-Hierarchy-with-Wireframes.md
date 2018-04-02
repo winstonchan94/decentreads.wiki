@@ -40,6 +40,9 @@
     * BookDetail (Should include all reviews)(best way?)
       * state: book: { ...details, reviews: { 1: {}...} 
 (SHOULD REVIEWS BE THEIR OWN ENTITY?)
+  * ReviewIndexContainer
+    *ReviewIndexItem
+      * state: reviews
 
 ## BookSearch (lower prio for now)
 * BookSearchIndexContainer
