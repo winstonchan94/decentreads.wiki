@@ -29,13 +29,13 @@
 ## Book List Display (search results, on dashboard while logged in, viewing shelf while logged in)
 * routes: '/', '/search', '/shelf/id'
 * Components 
- * BookListContainer 
-   * state: books
-   * BookList 
-    * BookListItem
+  * BookListContainer 
+    * state: books
+    * BookList 
+     * BookListItem
 
 ## Book 
 * Components
- * BookDetailContainer 
-   * BookDetail (Should include all reviews)(best way?)
-     * state: book: { ...details, reviews: { 1: {}...} 
+  * BookDetailContainer 
+    * BookDetail (Should include all reviews)(best way?)
+      * state: book: { ...details, reviews: { 1: {}...} 
