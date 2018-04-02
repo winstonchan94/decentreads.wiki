@@ -7,47 +7,47 @@
 ## NavBar 
 * NavBar
   * Components 
-    * SessionButtonsContainer + SessionButtons
-    * SessionFormContainer + SessionForm
-      * Route: /#/login
-      * State: errors.login
+    * `SessionButtonsContainer` + `SessionButtons`
+    * `SessionFormContainer` + `SessionForm`
+      * Route: `/#/login`
+      * State: `errors.login`
 
 ## SideBar (Shows the current user's shelves)
-* SideBar 
+* `SideBar` 
   * Components 
-    * ShelfIndexContainer 
+    * `ShelfIndexContainer` 
       * state: shelves 
-      * ShelfIndex 
-        * ShelfIndexItem
+      * `ShelfIndex` 
+        * `ShelfIndexItem`
 ## Session & Signup (Main page has both)
 * Components 
-  * SignupFormContainer + SignupForm
-    * Route: /#/signup
-    * State: errors.signup
+  * `SignupFormContainer` + `SignupForm`
+    * Route: `/#/signup`
+    * State: `errors.signup`
 ![Imgur](https://i.imgur.com/dBtuW4F.png)
 
 ## Book Index Display (search results, on dashboard while logged in, viewing shelf while logged in)
-* routes: '/#/', '/search', '/shelf/id'
+* routes: `/#/`, `/search`, `/shelf/id`
 * Components 
-   * BookIndexContainer 
+   * `BookIndexContainer` 
      * state: books
-     * BookIndex
-       * BookIndexItem
+     * `BookIndex`
+       * `BookIndexItem`
 ![Imgur](https://i.imgur.com/I0FlRMv.png)
 ## Book 
 * Components
-  * BookDetailContainer 
-    * BookDetail (Include reviews?)(best way?)
+  * `BookDetailContainer` 
+    * `BookDetail` (Include reviews?)(best way?)
       * state: book: { ...details, reviews: { 1: {}...} 
 (SHOULD REVIEWS BE THEIR OWN ENTITY?)
-  * ReviewIndexContainer
-    * ReviewIndexItem
+  * `ReviewIndexContainer`
+    * `ReviewIndexItem`
       * state: reviews
 ![Imgur](https://i.imgur.com/t8hyxUi.png)
 ## BookSearch (lower prio for now)
-* BookSearchIndexContainer
-  * BookSearchIndex
+* `BookSearchIndexContainer`
+  * `BookSearchIndex`
   * Route: /#/
   * State: ui
   * Components:
-    * BookSearchIndexItem
+    * `BookSearchIndexItem`
