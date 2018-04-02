@@ -5,4 +5,4 @@
    * MainPage
 
 ## Session & Signup (Main page has both)
-[Imgur](https://i.imgur.com/dBtuW4F.png)
+![Imgur](https://i.imgur.com/dBtuW4F.png)
