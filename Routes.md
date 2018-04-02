@@ -12,7 +12,7 @@
 * `POST /api/books` - adds a book to the database 
 * `PATCH /api/books/:id` - changes book information if originally submitted by current user 
 ### `reviews` 
-*` GET /api/books/:book_id/reviews` - returns reviews for specified book 
+* `GET /api/books/:book_id/reviews` - returns reviews for specified book 
 * `POST /api/books/:book_id/reviews` - creates a review for specified book 
 * `PATCH /api/reviews/:id` - edit a review if authored by current user 
 * `DELETE /api/reviews/:id` -remove a review if authored by current user
