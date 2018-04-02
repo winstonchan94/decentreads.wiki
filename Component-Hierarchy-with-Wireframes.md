@@ -41,9 +41,9 @@
       * state: book: { ...details, reviews: { 1: {}...} 
 
 ## BookSearch (lower prio for now)
-*BookSearchIndexContainer
-  *BookSearchIndex
-  *Route: /#/
-  *State: ui
-  *Components:
-    *BookSearchIndexItem
+* BookSearchIndexContainer
+  * BookSearchIndex
+  * Route: /#/
+  * State: ui
+  * Components:
+    * BookSearchIndexItem
