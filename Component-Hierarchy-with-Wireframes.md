@@ -27,7 +27,7 @@
 ![Imgur](https://i.imgur.com/dBtuW4F.png)
 
 ## Book Index Display (search results, on dashboard while logged in, viewing shelf while logged in)
-* routes: '/', '/search', '/shelf/id'
+* routes: '/#/', '/search', '/shelf/id'
 * Components 
    * BookIndexContainer 
      * state: books
