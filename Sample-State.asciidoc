@@ -13,14 +13,14 @@
                     publish_date: "January 16th 2018",
                     genres: ["Science Fiction", "Fantasy", "Fiction", "Science Fiction > Dystopia"]
                     status: "have read", 
-                    review_ids: [1, 5, 420],
+                    review_ids: [1, 5, 420]
             },
             shelves: {
                 1: {
                     id: 1,
                     title: "Favorites",
                     user: 1,
-                    book_ids: [1, 2, 3, 4],
+                    book_ids: [1, 2, 3, 4]
                 }
             },
             reviews: {
@@ -45,12 +45,12 @@
         errors: {
             login: ["Incorrect username/password combination"],
             signup: ["Could not create account"],
-            review: ["Review body cannot be blank"],
+            review: ["Review body cannot be blank"]
         },
         session: {
             currentUser: {
                id: 1,
-               email: "bobbert@bobbert.com",
+               email: "bobbert@bobbert.com"
             }
         }
     }
