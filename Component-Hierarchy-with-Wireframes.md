@@ -3,3 +3,5 @@
  * App
    * NavBar
    * MainPage
+
+## Session & Signup (Main page has both)
