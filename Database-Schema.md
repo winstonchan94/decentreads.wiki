@@ -22,7 +22,7 @@
 | `author_id`          | integer   | (probably not null, will just need to seed every author as a user), indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-## `Reviews`
+## `reviews`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -32,13 +32,13 @@
 | `rating`             | integer | not null |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-## `Shelves` 
+## `shelves` 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
 | `user_id`            | integer   | not null, foreign key          |
-## `Shelvings`
+## `shelvings`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
