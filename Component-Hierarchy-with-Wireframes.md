@@ -33,3 +33,9 @@
     * state: books
     * BookList 
       * BookListItem
+
+## Book 
+* Components
+  * BookDetailContainer 
+    * BookDetail (Should include all reviews)(best way?)
+      * state: book: { ...details, reviews: { 1: {}...} 
