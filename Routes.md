@@ -25,3 +25,7 @@
 ### shelvings (joins)
 * POST /api/shelvings - add a book to a shelf 
 * DELETE /api/shelvings/:id - remove a book from a shelf
+## Frontend Routes 
+* /users/:userId - user profiles
+* /books/:bookId - game details and accompanying reviews 
+* /shelves/:shelfId - shelf
