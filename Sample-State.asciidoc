@@ -48,7 +48,9 @@
             review: ["Review body cannot be blank"],
         },
         session: {
-            id: 1,
-            email: "bobbert@bobbert.com",
+            currentUser: {
+               id: 1,
+               email: "bobbert@bobbert.com",
+            }
         }
     }
