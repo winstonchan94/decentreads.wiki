@@ -41,7 +41,7 @@
       * state: book: { ...details, reviews: { 1: {}...} 
 (SHOULD REVIEWS BE THEIR OWN ENTITY?)
   * ReviewIndexContainer
-    *ReviewIndexItem
+    * ReviewIndexItem
       * state: reviews
 
 ## BookSearch (lower prio for now)
