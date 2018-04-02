@@ -15,10 +15,10 @@
 ## SideBar (Shows the current user's shelves)
 * SideBar 
   * Components 
-    * ShelfListContainer 
+    * ShelfIndexContainer 
       * state: shelves 
-      * ShelfList 
-        * ShelfListItem
+      * ShelfIndex 
+        * ShelfIndexItem
 ## Session & Signup (Main page has both)
 * Components 
   * SignupFormContainer + SignupForm
@@ -26,16 +26,19 @@
     * State: errors.signup
 ![Imgur](https://i.imgur.com/dBtuW4F.png)
 
-## Book List Display (search results, on dashboard while logged in, viewing shelf while logged in)
+## Book Index Display (search results, on dashboard while logged in, viewing shelf while logged in)
 * routes: '/', '/search', '/shelf/id'
 * Components 
-   * BookListContainer 
+   * BookIndexContainer 
      * state: books
-     * BookList 
-       * BookListItem
+     * BookIndex
+       * BookIndexItem
 
 ## Book 
 * Components
   * BookDetailContainer 
     * BookDetail (Should include all reviews)(best way?)
       * state: book: { ...details, reviews: { 1: {}...} 
+
+## BookSearch 
+* Components
