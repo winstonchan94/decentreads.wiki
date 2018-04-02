@@ -1,5 +1,4 @@
-# Home
-Welcome to the DecentReads wiki!
+# Welcome to the DecentReads wiki!
 
 * [MVP List](https://github.com/winstonchan94/decentreads/wiki/MVP-List)
 * [Database Schema](https://github.com/winstonchan94/decentreads/wiki/Database-Schema)
