@@ -6,7 +6,6 @@
                     title: Iron Gold,
                     author: Pierce Brown,
                     img_url: something.jpg,
-                    platforms: ["PS4", "XB1", "PC"],
                     description: "They call him father, liberator, warlord, Reaper. But he feels a boy as he falls toward 
                       the pale blue planet, his armor red, his army vast, his heart heavy. It is the tenth year of war and 
                       the thirty-second of his life.",
