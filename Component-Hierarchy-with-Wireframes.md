@@ -37,9 +37,8 @@
 ## Book 
 * Components
   * `BookDetailContainer` 
-    * `BookDetail` (Include reviews?)(best way?)
-      * state: book: { ...details, reviews: { 1: {}...} 
-(SHOULD REVIEWS BE THEIR OWN ENTITY?)
+    * `BookDetail` 
+      * state: books
   * `ReviewIndexContainer`
     * `ReviewIndexItem`
       * state: reviews
