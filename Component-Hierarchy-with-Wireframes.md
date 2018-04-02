@@ -30,12 +30,12 @@
 * routes: '/', '/search', '/shelf/id'
 * Components 
  * BookListContainer 
-  * state: books
-  * BookList 
+   * state: books
+   * BookList 
     * BookListItem
 
 ## Book 
 * Components
  * BookDetailContainer 
-  * BookDetail (Should include all reviews)(best way?)
-    * state: book: { ...details, reviews: { 1: {}...} 
+   * BookDetail (Should include all reviews)(best way?)
+     * state: book: { ...details, reviews: { 1: {}...} 
