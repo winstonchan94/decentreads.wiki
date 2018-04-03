@@ -18,7 +18,7 @@
 | `title`               | string    | not null                       |
 | `description`        | text      | not null |
 | `image_url`          | string    | not null |
-| `publish_date`       | string    | not null | 
+| `publish_date`       | datetime    | not null | 
 | `author_id`          | integer   | (probably not null, will just need to seed every author as a user), indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
