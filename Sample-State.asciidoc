@@ -12,7 +12,7 @@
                     publish_date: "January 16th 2018",
                     genres: ["Science Fiction", "Fantasy", "Fiction", "Science Fiction > Dystopia"]
                     status: "have read", 
-                    review_ids: [1, 5, 420]
+                    reviewIds: [1, 5, 420]
             },
             shelves: {
                 1: {
