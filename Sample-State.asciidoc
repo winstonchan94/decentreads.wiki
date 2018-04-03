@@ -5,7 +5,7 @@
                     id: 1,
                     title: Iron Gold,
                     author: Pierce Brown,
-                    img_url: something.jpg,
+                    imgUrl: something.jpg,
                     description: "They call him father, liberator, warlord, Reaper. But he feels a boy as he falls toward 
                       the pale blue planet, his armor red, his army vast, his heart heavy. It is the tenth year of war and 
                       the thirty-second of his life.",
@@ -19,14 +19,14 @@
                     id: 1,
                     title: "Favorites",
                     user: 1,
-                    book_ids: [1, 2, 3, 4]
+                    bookIds: [1, 2, 3, 4]
                 }
             },
             reviews: {
                 1: {
                     id: 1,
-                    user_id: 1,
-                    book_id: 1,
+                    userId: 1,
+                    bookId: 1,
                     score: 3,
                     body: "this book is decent"
                 }
