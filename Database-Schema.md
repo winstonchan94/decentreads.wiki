@@ -16,7 +16,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`               | string    | not null                       |
 | `description`        | text      | not null |
-| `publish_date`       | datetime    | not null | 
+| `publish_date`       | date    | not null | 
 | `author_id`          | integer   | indexed, foreign key |
 
 ## `reviews`
