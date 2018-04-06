@@ -1,5 +1,5 @@
 # Welcome to the DecentReads wiki!
-[hello](goodreads.com)
+[DecentReads](https://decent-reads.herokuapp.com/)
 * [MVP List](https://github.com/winstonchan94/decentreads/wiki/MVP-List)
 * [Database Schema](https://github.com/winstonchan94/decentreads/wiki/Database-Schema)
 * [Routes](https://github.com/winstonchan94/decentreads/wiki/Routes)
