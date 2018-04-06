@@ -2,14 +2,12 @@
 2. **New account creation, login, and guest/demo login (04/04/2018, 2 days)**
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the site
-   * Users can't use certain features without logging in (submitting new books, adding books to shelf, rating books, 
+   * Users can't use certain features without logging in (adding books to shelf, rating books, 
       marking books as read)
    * Adequate Styling
    * Smooth, bug-free navigation
    * Adequate seeds to represent the feature
 3. **Books (04/06/2018, 2 days)**
-   * Logged in users can add new books to the database
-   * Logged in authors can edit the details of their books 
    * Users may browse a list of books
    * Users can search books by title (tentative)
    * Adequate Styling
