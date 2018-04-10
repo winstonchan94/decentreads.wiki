@@ -9,6 +9,7 @@
    * Adequate seeds to represent the feature
 3. **Books (04/06/2018, 2 days)**
    * Users may browse a list of books
+   * Users may view a book details page
    * Users can search books by title (tentative)
    * Adequate Styling
    * Smooth, bug-free navigation
