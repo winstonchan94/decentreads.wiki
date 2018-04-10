@@ -18,6 +18,7 @@
 | `description`        | text      | not null |
 | `publish_date`       | date    | not null | 
 | `author_id`          | integer   | indexed, foreign key |
+| `cover_url` | string | |
 
 ## `reviews`
 | column name          | data type | details                        |
